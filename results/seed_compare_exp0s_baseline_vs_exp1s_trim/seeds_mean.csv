@@ -1,0 +1,7 @@
+﻿exp,val_view,n_seeds,window_acc_last_mean,window_acc_last_std,window_acc_last_active_mean,window_acc_last_active_std,video_acc_last_mean,video_acc_last_std,recall_bat_last_mean,recall_bat_last_std,recall_catch_last_mean,recall_catch_last_std,recall_pitch_last_mean,recall_pitch_last_std
+exp0s_baseline,session1,6,0.85,0.012,0.919,0.005,1.0,0.0,0.948,0.018,0.957,0.015,0.636,0.051
+exp0s_baseline,session2,6,0.877,0.042,0.885,0.026,1.0,0.0,0.897,0.047,1.0,0.0,0.736,0.151
+exp0s_baseline,ALL (pooled),6,0.861,0.019,0.904,0.012,1.0,0.0,0.929,0.018,0.977,0.008,0.679,0.072
+exp1s_trim,session1,6,0.778,0.008,0.879,0.009,0.889,0.0,0.956,0.0,0.9,0.024,0.456,0.014
+exp1s_trim,session2,6,0.917,0.0,0.962,0.0,1.0,0.0,1.0,0.0,1.0,0.0,0.759,0.0
+exp1s_trim,ALL (pooled),6,0.836,0.005,0.916,0.005,0.944,0.0,0.972,0.0,0.946,0.013,0.587,0.008

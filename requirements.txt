@@ -1,0 +1,8 @@
+numpy==1.26.4
+pandas==2.3.3
+opencv-python==4.11.0.86
+mediapipe==0.10.21
+protobuf==4.25.3
+torch==2.14.1
+matplotlib==3.10.9
+imageio-ffmpeg==0.8.2

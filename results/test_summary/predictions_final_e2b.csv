@@ -1,0 +1,13 @@
+﻿video,group,true,pred,confidence,correct,window_acc,p_bat,p_catch,p_pitch
+pitcher_front_lefthand,test_lefty,pitch,pitch,0.522,O,0.50,0.477,0.001,0.522
+pitcher_front_otherplace,test_place,pitch,pitch,0.766,O,0.75,0.233,0.001,0.766
+pitcher_right_lefthand,test_lefty,pitch,bat,0.507,X,0.50,0.507,0.001,0.492
+pitcher_right_otherplace,test_place,pitch,pitch,0.927,O,1.00,0.071,0.002,0.927
+batter_front_lefthand,test_lefty,bat,bat,0.896,O,0.91,0.896,0.000,0.103
+batter_front_otherplace,test_place,bat,bat,0.970,O,1.00,0.970,0.000,0.030
+batter_right_lefthand,test_lefty,bat,bat,0.921,O,1.00,0.921,0.000,0.079
+batter_right_otherplace,test_place,bat,bat,0.974,O,1.00,0.974,0.000,0.026
+catcher_front_lefthand,test_lefty,catch,catch,0.992,O,1.00,0.000,0.992,0.008
+catcher_front_otherplace,test_place,catch,catch,0.999,O,1.00,0.000,0.999,0.001
+catcher_right_lefthand,test_lefty,catch,catch,1.000,O,1.00,0.000,1.000,0.000
+catcher_right_otherplace,test_place,catch,catch,0.999,O,1.00,0.000,0.999,0.001

@@ -1,0 +1,48 @@
+# ---- 영상은 올리지 않음 (원본·테스트·데모) ----
+*.mp4
+*.MP4
+*.mov
+*.MOV
+
+# ---- data: 키포인트(.npz)만 ----
+data/*
+!data/raw_keypoints/
+!data/test_keypoints/
+
+# ---- checkpoints: 최종 모델만 (나머지는 run_experiments.sh로 재생성) ----
+checkpoints/*
+!checkpoints/final_e2b.pth
+
+# ---- results: 보고서·README에 쓰인 요약만 ----
+results/*
+!results/experiments.csv
+!results/timeline_exp1v_trim_vs_exp2a_yaw_vs_exp2b_inv.png
+!results/seed_compare_*/
+!results/exp0v_baseline_summary/
+!results/exp1v_trim_summary/
+!results/exp2a_yaw_summary/
+!results/exp2b_inv_summary/
+!results/exp3_augyaw_summary/
+!results/exp0s_baseline_summary/
+!results/exp1s_trim_summary/
+!results/test_summary/
+!results/data_viz/
+!results/report_figs/
+# 얼굴이 보이는 영상 프레임 그림, 로컬 경로 의존 스크립트
+results/data_viz/v1_contact_sheet.png
+results/report_figs/r4_*
+results/report_figs/build_report.py
+
+# ---- 이 프로젝트에서 쓰지 않는 수업 템플릿 파일 ----
+utils/
+environment.yml
+scripts/ex2_mnist.py
+scripts/play_all.py
+scripts/visualize_motion.py
+scripts/p1_2_post_processing.py
+
+__pycache__/
+*.pyc
+.vscode/
+.DS_Store
+data/raw_keypoints/__init__.py
