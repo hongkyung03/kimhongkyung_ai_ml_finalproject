@@ -1,4 +1,0 @@
-﻿val_view,window_acc_best,video_acc_best,window_acc_last,video_acc_last,window_acc_last_active,video_acc_last_active,recall_bat_last,recall_catch_last,recall_pitch_last,recall_bat_last_active,recall_catch_last_active,recall_pitch_last_active
-session1,0.805,0.889,0.771,0.889,0.874,1.0,0.956,0.886,0.447,0.972,0.886,0.708
-session2,0.952,1.0,0.917,1.0,0.962,1.0,1.0,1.0,0.759,1.0,1.0,0.87
-ALL (pooled),0.866,0.944,0.832,0.944,0.913,1.0,0.972,0.938,0.582,0.984,0.938,0.787

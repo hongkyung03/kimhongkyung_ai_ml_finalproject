@@ -13,21 +13,14 @@ data/*
 checkpoints/*
 !checkpoints/final_e2b.pth
 
-# ---- results: 보고서·README에 쓰인 요약만 ----
+# ---- results: 보고서·README에 쓰인 요약만 (나머지는 run_experiments.sh로 재생성) ----
 results/*
 !results/experiments.csv
-!results/timeline_exp1v_trim_vs_exp2a_yaw_vs_exp2b_inv.png
-!results/seed_compare_*/
-!results/exp0v_baseline_summary/
-!results/exp1v_trim_summary/
-!results/exp2a_yaw_summary/
-!results/exp2b_inv_summary/
-!results/exp3_augyaw_summary/
-!results/exp0s_baseline_summary/
-!results/exp1s_trim_summary/
+!results/seed_compare_exp0v_baseline_vs_exp1v_trim_vs_exp2a_yaw_vs_exp2b_inv_vs_exp3_augyaw/
 !results/test_summary/
 !results/data_viz/
 !results/report_figs/
+results/test_summary/test_long.csv
 # 얼굴이 보이는 영상 프레임 그림, 로컬 경로 의존 스크립트
 results/data_viz/v1_contact_sheet.png
 results/report_figs/r4_*
